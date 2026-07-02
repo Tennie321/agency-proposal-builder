@@ -1,0 +1,24 @@
+{
+  "product_name": "Agency Proposal Builder",
+  "version": "1.0",
+  "date": "2026-07-02",
+  "suggested_price": "$17",
+  "bundle_price": "$37 (in AI Revenue Toolkit bundle)",
+  "description": "Generate professional AI automation client proposals from your terminal. Interactive wizard, HTML proposals, CSV quotes, retainer tiers. Built for AI automation agencies.",
+  "features": [
+    "Interactive proposal generation wizard",
+    "8 pre-built AI automation service categories",
+    "3 retainer tiers (Starter $997/mo, Growth $1,997/mo, Scale $3,997/mo)",
+    "Professional HTML proposal output",
+    "Plain-text summary for email",
+    "CSV quote for client records",
+    "Configurable agency profile and pricing",
+    "Timestamped proposal archive with search"
+  ],
+  "target_customers": [
+    "AI automation agencies",
+    "Digital marketing agencies expanding into AI",
+    "Independent AI consultants",
+    "SaaS implementation partners"
+  ]
+}
